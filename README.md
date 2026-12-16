@@ -1,5 +1,5 @@
 # SmartStage
-**Nom et prénom :** À COMPLÉTER
+**Nom et prénom : Mohamed ATFANI
 
 Consultation et gestion d'offres de stage (M117, EST Béni Mellal).
 
