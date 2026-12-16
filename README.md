@@ -41,4 +41,4 @@ npm run dev               # http://localhost:5173
 | PATCH, DELETE | /stages/:id |
 
 ## Captures
-Ajouter les images dans `docs/`.
+Ajouter les images dans docs/.
